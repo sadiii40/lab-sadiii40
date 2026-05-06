@@ -1,0 +1,17 @@
+"""
+Program: Lab3_username_remove.py
+Author: Sadikshya
+Purpose: Remove 'binoculars' from the list and print total items
+Date: 2026-02-02
+"""
+
+from Lab3_sadiii40_part3_replace import camping_items
+
+#Remove binoculars
+camping_items.remove("binoculars")
+
+#Print the updated list
+print("Updated list:", camping_items)
+
+#Printing total number of items
+print(f"Total items to bring: {len(camping_items)}")
